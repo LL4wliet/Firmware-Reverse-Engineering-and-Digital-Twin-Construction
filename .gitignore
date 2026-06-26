@@ -1,0 +1,23 @@
+# Compiled binaries
+*.exe
+*.out
+*.o
+*.a
+
+# Build directories
+build/
+cmake-build-*/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Redundant archive (source files tracked directly)
+files.zip
+
+# IDE / OS
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
